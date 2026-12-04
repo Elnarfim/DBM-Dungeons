@@ -1,4 +1,4 @@
-## Interface: 11509, 20506, 30405, 38002, 40402, 50504, 120105, 120107
+## Interface: 11509, 20506, 30405, 38002, 40402, 50504, 120107, 120200
 ## AllowLoadGameType: standard, classic
 ## Category: DBM
 ## Title:|cffffe00a<|r|cffff7d0aDBM Mod|r|cffffe00a>|r |cff10ff10World Events|r
@@ -39,7 +39,7 @@
 ## X-DBM-Mod-SubCategories-zhTW: 節慶,任務,DMF,Events [AllowLoadGameType standard]
 ## X-DBM-Mod-SubCategories-zhTW: 節慶,任務 [AllowLoadGameType tbc, wrath]
 ## X-DBM-Mod-SubCategories-zhCN: 节日,任务,暗月马戏团 [AllowLoadGameType cata, mists, vanilla]
-## X-DBM-Mod-SubCategories-zhCN: 节日,任务,暗月马戏团,Events [AllowLoadGameType standard]
+## X-DBM-Mod-SubCategories-zhCN: 节日,任务,暗月马戏团,事件 [AllowLoadGameType standard]
 ## X-DBM-Mod-SubCategories-zhCN: 节日,任务 [AllowLoadGameType tbc, wrath]
 ## X-DBM-Mod-SubCategories-esES: Fiestas,Misiones,Feria de la Luna Negra [AllowLoadGameType cata, mists, vanilla]
 ## X-DBM-Mod-SubCategories-esES: Fiestas,Misiones,Feria de la Luna Negra,Eventos [AllowLoadGameType standard]
